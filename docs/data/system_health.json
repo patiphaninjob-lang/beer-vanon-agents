@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T04:01:55.620689+00:00",
-  "status": "fail",
+  "updated": "2026-11-30T23:36:42.028931+00:00",
+  "status": "warning",
   "checks": [
     {
       "name": "env",
@@ -12,30 +12,30 @@
       "name": "groq",
       "status": "ok",
       "message": "models reachable (11)",
-      "elapsed_ms": 317
+      "elapsed_ms": 310
     },
     {
       "name": "gmail",
       "status": "ok",
       "message": "smtp login ok",
-      "elapsed_ms": 456
+      "elapsed_ms": 337
     },
     {
       "name": "universe",
       "status": "ok",
-      "message": "nasdaq_screener candidates 262, dynamic 240",
-      "elapsed_ms": 3510
+      "message": "nasdaq_screener candidates 261, dynamic 240",
+      "elapsed_ms": 3293
     },
     {
       "name": "yfinance",
-      "status": "fail",
-      "message": "SPY history unavailable",
-      "elapsed_ms": 887
+      "status": "ok",
+      "message": "SPY and SPCX history ok",
+      "elapsed_ms": 849
     },
     {
       "name": "archive_freshness",
-      "status": "ok",
-      "message": "latest archive age 0.1h",
+      "status": "warning",
+      "message": "latest archive age 67.7h",
       "elapsed_ms": 0
     }
   ]
