@@ -1,9 +1,9 @@
 {
   "source": "nasdaq_screener",
-  "updated": "2026-12-01T00:05:36.585053+00:00",
+  "updated": "2026-12-01T11:45:59.503739+00:00",
   "static_count": 139,
   "dynamic_count": 240,
-  "candidate_count": 261,
+  "candidate_count": 262,
   "new_dynamic_tickers": [
     "ABNB",
     "ABT",
@@ -14,11 +14,12 @@
     "AMX",
     "ANET",
     "ANT",
-    "AON",
     "APH",
+    "APO",
     "APP",
     "ARM",
     "ASML",
+    "ASX",
     "AZN",
     "BABA",
     "BAM",
@@ -53,8 +54,7 @@
     "FDX",
     "GD",
     "GEV",
-    "GLW",
-    "GOOG"
+    "GLW"
   ],
   "error": "",
   "selected_count": 100,
