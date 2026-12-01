@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-28T03:56:27.447050",
+  "updated": "2026-12-01T08:04:06.901153",
   "latest": {
-    "date": "2026-11-28",
-    "archive_key": "2026-11-28-premarket",
+    "date": "2026-12-01",
+    "archive_key": "2026-12-01-premarket",
     "run_phase": "premarket",
-    "generated": "2026-11-28T03:56:27.433156",
-    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-11-28&phase=premarket",
+    "generated": "2026-12-01T08:04:06.887656",
+    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-01&phase=premarket",
     "health": {
       "status": "warning",
       "issues": [
@@ -26,23 +26,23 @@
         "market_cap": [],
         "fallback_analysis": [
           "AAPL",
-          "MSFT",
           "NVDA",
           "GOOGL",
+          "MSFT",
           "GOOG",
           "AMZN",
           "TSM",
           "SPCX",
-          "META",
           "TSLA",
+          "META",
           "AVGO",
-          "LLY",
-          "BRK-A",
-          "BRK-B",
           "ANT",
+          "LLY",
+          "BRK-B",
+          "BRK-A",
           "WMT",
-          "JPM",
           "SKHY",
+          "JPM",
           "V",
           "MU"
         ]
@@ -126,11 +126,11 @@
       }
     },
     "premarket": {
-      "date": "2026-11-28",
-      "archive_key": "2026-11-28-premarket",
+      "date": "2026-12-01",
+      "archive_key": "2026-12-01-premarket",
       "run_phase": "premarket",
-      "generated": "2026-11-28T03:56:27.433156",
-      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-11-28&phase=premarket",
+      "generated": "2026-12-01T08:04:06.887656",
+      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-01&phase=premarket",
       "health": {
         "status": "warning",
         "issues": [
@@ -151,23 +151,23 @@
           "market_cap": [],
           "fallback_analysis": [
             "AAPL",
-            "MSFT",
             "NVDA",
             "GOOGL",
+            "MSFT",
             "GOOG",
             "AMZN",
             "TSM",
             "SPCX",
-            "META",
             "TSLA",
+            "META",
             "AVGO",
-            "LLY",
-            "BRK-A",
-            "BRK-B",
             "ANT",
+            "LLY",
+            "BRK-B",
+            "BRK-A",
             "WMT",
-            "JPM",
             "SKHY",
+            "JPM",
             "V",
             "MU"
           ]
