@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03T21:24:19.681952",
+  "updated": "2026-12-04T06:04:59.654475",
   "latest": {
-    "date": "2026-12-03",
-    "archive_key": "2026-12-03-premarket",
-    "run_phase": "premarket",
-    "generated": "2026-12-03T21:24:19.668928",
-    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-03&phase=premarket",
+    "date": "2026-12-04",
+    "archive_key": "2026-12-04-postmarket",
+    "run_phase": "postmarket",
+    "generated": "2026-12-04T06:04:59.643749",
+    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-04&phase=postmarket",
     "health": {
       "status": "warning",
       "issues": [
@@ -34,17 +34,17 @@
           "TSM",
           "SPCX",
           "TSLA",
-          "META",
           "AVGO",
           "ANT",
+          "META",
           "LLY",
           "BRK-A",
           "BRK-B",
           "WMT",
           "SKHY",
-          "JPM",
           "MU",
-          "V"
+          "JPM",
+          "AMD"
         ]
       }
     }
@@ -77,11 +77,11 @@
       }
     },
     "postmarket": {
-      "date": "2026-12-03",
-      "archive_key": "2026-12-03-postmarket",
+      "date": "2026-12-04",
+      "archive_key": "2026-12-04-postmarket",
       "run_phase": "postmarket",
-      "generated": "2026-12-03T02:12:13.291087",
-      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-03&phase=postmarket",
+      "generated": "2026-12-04T06:04:59.643749",
+      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-04&phase=postmarket",
       "health": {
         "status": "warning",
         "issues": [
@@ -110,17 +110,17 @@
             "TSM",
             "SPCX",
             "TSLA",
-            "META",
             "AVGO",
             "ANT",
+            "META",
             "LLY",
-            "BRK-B",
             "BRK-A",
+            "BRK-B",
             "WMT",
             "SKHY",
-            "JPM",
             "MU",
-            "V"
+            "JPM",
+            "AMD"
           ]
         }
       }
