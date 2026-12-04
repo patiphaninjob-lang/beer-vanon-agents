@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-05T03:42:36.985165",
+  "updated": "2026-12-05T05:41:26.664494",
   "latest": {
-    "date": "2026-12-05",
-    "archive_key": "2026-12-05-premarket",
+    "date": "2026-12-04",
+    "archive_key": "2026-12-04-premarket",
     "run_phase": "premarket",
-    "generated": "2026-12-05T03:42:36.974530",
-    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-05&phase=premarket",
+    "generated": "2026-12-05T05:41:26.654306",
+    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-04&phase=premarket",
     "health": {
       "status": "warning",
       "issues": [
@@ -33,8 +33,8 @@
           "AMZN",
           "TSM",
           "SPCX",
-          "TSLA",
           "ANT",
+          "TSLA",
           "META",
           "AVGO",
           "LLY",
@@ -126,11 +126,11 @@
       }
     },
     "premarket": {
-      "date": "2026-12-05",
-      "archive_key": "2026-12-05-premarket",
+      "date": "2026-12-04",
+      "archive_key": "2026-12-04-premarket",
       "run_phase": "premarket",
-      "generated": "2026-12-05T03:42:36.974530",
-      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-05&phase=premarket",
+      "generated": "2026-12-05T05:41:26.654306",
+      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-04&phase=premarket",
       "health": {
         "status": "warning",
         "issues": [
@@ -158,8 +158,8 @@
             "AMZN",
             "TSM",
             "SPCX",
-            "TSLA",
             "ANT",
+            "TSLA",
             "META",
             "AVGO",
             "LLY",
