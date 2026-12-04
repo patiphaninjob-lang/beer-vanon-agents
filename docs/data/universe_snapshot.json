@@ -1,20 +1,22 @@
 {
   "source": "nasdaq_screener",
-  "updated": "2026-12-03T22:06:29.041908+00:00",
+  "updated": "2026-12-04T19:44:08.558411+00:00",
   "static_count": 139,
   "dynamic_count": 240,
-  "candidate_count": 261,
+  "candidate_count": 260,
   "new_dynamic_tickers": [
     "ABNB",
     "ABT",
     "ACN",
     "ADP",
     "AEM",
+    "AJG",
     "AMX",
     "ANET",
     "ANT",
     "APH",
     "APP",
+    "ARGX",
     "ARM",
     "ASML",
     "ASX",
@@ -24,7 +26,6 @@
     "BBVA",
     "BHP",
     "BMO",
-    "BN",
     "BNS",
     "BNY",
     "BP",
@@ -53,411 +54,410 @@
     "GD",
     "GEV",
     "GLW",
-    "GOOG",
-    "GOOGM"
+    "GOOG"
   ],
   "error": "",
   "selected_count": 100,
   "selected": [
     {
       "ticker": "AAPL",
-      "market_cap": 5040487415397.4
-    },
-    {
-      "ticker": "NVDA",
-      "market_cap": 3635813966857.91
+      "market_cap": 5027257311227.967
     },
     {
       "ticker": "GOOGL",
-      "market_cap": 3586282634948.7305
+      "market_cap": 3516575865051.2695
     },
     {
       "ticker": "GOOG",
-      "market_cap": 3537475439941.4062
+      "market_cap": 3467768670043.9453
+    },
+    {
+      "ticker": "NVDA",
+      "market_cap": 3362831940261.841
     },
     {
       "ticker": "MSFT",
-      "market_cap": 3468849628402.573
+      "market_cap": 3345500645676.0
     },
     {
       "ticker": "AMZN",
-      "market_cap": 2798223917627.0483
+      "market_cap": 2757728767469.605
     },
     {
       "ticker": "TSM",
-      "market_cap": 1950373106082.2622
+      "market_cap": 1869204835381.881
     },
     {
       "ticker": "SPCX",
-      "market_cap": 1884236853589.6711
+      "market_cap": 1789303693046.6453
     },
     {
       "ticker": "TSLA",
-      "market_cap": 1678973503744.1118
-    },
-    {
-      "ticker": "AVGO",
-      "market_cap": 1642510499850.1663
+      "market_cap": 1628852441311.0962
     },
     {
       "ticker": "ANT",
-      "market_cap": 1617898393082.4866
+      "market_cap": 1620571680745.5315
     },
     {
       "ticker": "META",
-      "market_cap": 1604066973633.3235
+      "market_cap": 1605012770415.2866
+    },
+    {
+      "ticker": "AVGO",
+      "market_cap": 1520019285712.3337
     },
     {
       "ticker": "LLY",
-      "market_cap": 1238981757376.0403
+      "market_cap": 1262065449649.133
     },
     {
       "ticker": "BRK-A",
-      "market_cap": 1222023328800.0
+      "market_cap": 1231053596809.5
     },
     {
       "ticker": "BRK-B",
-      "market_cap": 1220451365270.5107
+      "market_cap": 1230436501929.32
     },
     {
       "ticker": "WMT",
-      "market_cap": 998043953193.4957
+      "market_cap": 1003428515140.6609
     },
     {
       "ticker": "SKHY",
-      "market_cap": 990204368648.6908
-    },
-    {
-      "ticker": "MU",
-      "market_cap": 863798477915.9427
+      "market_cap": 948324157647.0074
     },
     {
       "ticker": "JPM",
-      "market_cap": 852211657258.3225
+      "market_cap": 847683797661.5259
     },
     {
-      "ticker": "AMD",
-      "market_cap": 811693796844.3276
+      "ticker": "MU",
+      "market_cap": 840532324499.4427
     },
     {
       "ticker": "V",
-      "market_cap": 802909711323.6925
+      "market_cap": 803954383978.54
+    },
+    {
+      "ticker": "AMD",
+      "market_cap": 752724004431.3345
     },
     {
       "ticker": "XOM",
-      "market_cap": 658264105870.2017
+      "market_cap": 661343938733.5
     },
     {
       "ticker": "JNJ",
-      "market_cap": 636444699879.5247
+      "market_cap": 643449981569.4182
     },
     {
       "ticker": "MA",
-      "market_cap": 580926382986.8837
+      "market_cap": 580543063369.8289
     },
     {
       "ticker": "ASML",
-      "market_cap": 527336251667.7046
+      "market_cap": 515141628665.0569
     },
     {
       "ticker": "ABBV",
-      "market_cap": 504831227782.27374
+      "market_cap": 509349254628.8628
     },
     {
       "ticker": "COST",
-      "market_cap": 485341855113.17505
+      "market_cap": 488545671651.57495
     },
     {
       "ticker": "PLTR",
-      "market_cap": 437974366143.46387
+      "market_cap": 431565094038.7805
     },
     {
       "ticker": "CSCO",
-      "market_cap": 429963389321.92236
+      "market_cap": 428741240010.0
     },
     {
       "ticker": "CVX",
-      "market_cap": 414309698721.2322
+      "market_cap": 414582873046.3215
     },
     {
       "ticker": "KO",
-      "market_cap": 408035429910.568
+      "market_cap": 409153933707.5228
     },
     {
       "ticker": "PG",
-      "market_cap": 405959703349.82434
+      "market_cap": 407790771838.07025
     },
     {
       "ticker": "PANW",
-      "market_cap": 379228113006.5918
+      "market_cap": 379958789978.02734
     },
     {
       "ticker": "HD",
-      "market_cap": 354107822020.5646
+      "market_cap": 356901826583.3849
     },
     {
       "ticker": "MRK",
-      "market_cap": 351913821962.0
+      "market_cap": 356868952252.881
     },
     {
       "ticker": "GE",
-      "market_cap": 350864320086.25146
-    },
-    {
-      "ticker": "ORCL",
-      "market_cap": 335745987085.3319
-    },
-    {
-      "ticker": "INTC",
-      "market_cap": 335163907299.04175
-    },
-    {
-      "ticker": "BAC",
-      "market_cap": 327690937276.71173
+      "market_cap": 348663275448.8578
     },
     {
       "ticker": "UNH",
-      "market_cap": 325229328208.44763
+      "market_cap": 325300997985.774
+    },
+    {
+      "ticker": "BAC",
+      "market_cap": 321963751167.07166
+    },
+    {
+      "ticker": "INTC",
+      "market_cap": 318953141078.949
+    },
+    {
+      "ticker": "ORCL",
+      "market_cap": 306096576907.729
     },
     {
       "ticker": "PM",
-      "market_cap": 293105195790.0895
+      "market_cap": 295653589181.5534
     },
     {
       "ticker": "NVS",
-      "market_cap": 291093560374.1548
+      "market_cap": 294398651625.1548
     },
     {
       "ticker": "AZN",
-      "market_cap": 288890736338.7449
+      "market_cap": 292799049352.25806
     },
     {
       "ticker": "HSBC",
-      "market_cap": 286115312943.77747
-    },
-    {
-      "ticker": "CRWD",
-      "market_cap": 279930622001.8104
+      "market_cap": 283575763084.1177
     },
     {
       "ticker": "RTX",
-      "market_cap": 277296545621.2183
+      "market_cap": 278484039301.6948
     },
     {
       "ticker": "SHEL",
-      "market_cap": 274953840851.36554
+      "market_cap": 275109456437.3621
     },
     {
-      "ticker": "AMAT",
-      "market_cap": 273060997531.22433
+      "ticker": "CRWD",
+      "market_cap": 273922258122.95676
     },
     {
       "ticker": "CAT",
-      "market_cap": 272776456360.10034
+      "market_cap": 271330471059.16638
     },
     {
       "ticker": "MS",
-      "market_cap": 271547603988.40613
-    },
-    {
-      "ticker": "TXN",
-      "market_cap": 269224152664.84912
-    },
-    {
-      "ticker": "LRCX",
-      "market_cap": 263500133789.7339
-    },
-    {
-      "ticker": "IBM",
-      "market_cap": 259596344200.18112
-    },
-    {
-      "ticker": "RY",
-      "market_cap": 259580587312.5
+      "market_cap": 267225788655.6874
     },
     {
       "ticker": "AMGN",
-      "market_cap": 258296048762.16888
+      "market_cap": 261920162348.09235
+    },
+    {
+      "ticker": "TXN",
+      "market_cap": 261447958352.15088
     },
     {
       "ticker": "TMO",
-      "market_cap": 257326979102.99902
+      "market_cap": 260869109896.49927
     },
     {
-      "ticker": "ANET",
-      "market_cap": 254133371974.0541
+      "ticker": "RY",
+      "market_cap": 260675507398.18073
+    },
+    {
+      "ticker": "AMAT",
+      "market_cap": 259569841000.22433
+    },
+    {
+      "ticker": "IBM",
+      "market_cap": 257597394084.50348
     },
     {
       "ticker": "TM",
-      "market_cap": 248921593090.81546
+      "market_cap": 254590088694.67145
     },
     {
-      "ticker": "NFLX",
-      "market_cap": 245476157468.73514
+      "ticker": "LRCX",
+      "market_cap": 250084030387.83264
+    },
+    {
+      "ticker": "ANET",
+      "market_cap": 246123405796.87164
     },
     {
       "ticker": "WFC",
-      "market_cap": 243329979367.28387
-    },
-    {
-      "ticker": "GS",
-      "market_cap": 243026328710.86798
+      "market_cap": 242729618464.80402
     },
     {
       "ticker": "LIN",
-      "market_cap": 242460513765.92004
+      "market_cap": 242535103671.90747
     },
     {
-      "ticker": "DELL",
-      "market_cap": 239180035638.16833
+      "ticker": "NFLX",
+      "market_cap": 241061869654.52228
+    },
+    {
+      "ticker": "GS",
+      "market_cap": 237750866525.47192
     },
     {
       "ticker": "SAP",
-      "market_cap": 233380092188.04822
+      "market_cap": 236144416254.9807
     },
     {
       "ticker": "MUFG",
-      "market_cap": 230918873243.86313
+      "market_cap": 230075684787.26886
     },
     {
-      "ticker": "GEV",
-      "market_cap": 222696640438.84546
+      "ticker": "DELL",
+      "market_cap": 229439379651.33667
     },
     {
       "ticker": "DIS",
-      "market_cap": 221958450144.10712
-    },
-    {
-      "ticker": "BABA",
-      "market_cap": 217080628691.53653
+      "market_cap": 221762043412.26434
     },
     {
       "ticker": "GILD",
-      "market_cap": 213090177670.41306
+      "market_cap": 216135211238.9109
+    },
+    {
+      "ticker": "BABA",
+      "market_cap": 212503168134.18298
+    },
+    {
+      "ticker": "GEV",
+      "market_cap": 209669226849.9303
     },
     {
       "ticker": "AXP",
-      "market_cap": 209923013117.9901
-    },
-    {
-      "ticker": "APH",
-      "market_cap": 202676962832.39227
-    },
-    {
-      "ticker": "KLAC",
-      "market_cap": 201034065348.23328
-    },
-    {
-      "ticker": "MCD",
-      "market_cap": 198325513064.0
+      "market_cap": 207971704289.97528
     },
     {
       "ticker": "VZ",
-      "market_cap": 196578300341.31104
+      "market_cap": 200598565786.55518
     },
     {
-      "ticker": "C",
-      "market_cap": 194685160070.935
+      "ticker": "MCD",
+      "market_cap": 200245248429.23364
+    },
+    {
+      "ticker": "APH",
+      "market_cap": 197219897867.5884
     },
     {
       "ticker": "BHP",
-      "market_cap": 192694777858.2228
+      "market_cap": 193863854905.8912
     },
     {
-      "ticker": "ARM",
-      "market_cap": 192204105224.60938
+      "ticker": "C",
+      "market_cap": 192831326463.5
+    },
+    {
+      "ticker": "KLAC",
+      "market_cap": 192069697314.94095
     },
     {
       "ticker": "TTE",
-      "market_cap": 191327130774.35156
+      "market_cap": 190462823455.23633
     },
     {
       "ticker": "PEP",
-      "market_cap": 190116002259.1596
+      "market_cap": 188010569767.27307
     },
     {
       "ticker": "WELL",
-      "market_cap": 183945341078.45935
-    },
-    {
-      "ticker": "TD",
-      "market_cap": 183665393166.64862
+      "market_cap": 186083808903.74515
     },
     {
       "ticker": "NEE",
-      "market_cap": 183388446044.9361
+      "market_cap": 183440865895.22086
     },
     {
-      "ticker": "NVO",
-      "market_cap": 183166014879.08484
+      "ticker": "TD",
+      "market_cap": 182675424549.548
     },
     {
       "ticker": "SHOP",
-      "market_cap": 181296679575.34784
+      "market_cap": 181734092348.04352
     },
     {
-      "ticker": "QCOM",
-      "market_cap": 180862098693.84766
+      "ticker": "NVO",
+      "market_cap": 181470023924.11087
     },
     {
       "ticker": "DE",
-      "market_cap": 179513897131.0935
+      "market_cap": 180522309995.542
     },
     {
       "ticker": "UNP",
-      "market_cap": 179439850537.53662
-    },
-    {
-      "ticker": "BLK",
-      "market_cap": 178877911687.49817
-    },
-    {
-      "ticker": "TMUS",
-      "market_cap": 178720469472.17734
+      "market_cap": 179734001591.84326
     },
     {
       "ticker": "ABT",
-      "market_cap": 176848557935.20325
+      "market_cap": 178892249552.9299
+    },
+    {
+      "ticker": "TMUS",
+      "market_cap": 178455651329.42734
+    },
+    {
+      "ticker": "QCOM",
+      "market_cap": 177470200653.07617
+    },
+    {
+      "ticker": "BLK",
+      "market_cap": 177074256686.5067
+    },
+    {
+      "ticker": "ARM",
+      "market_cap": 174688194122.31445
     },
     {
       "ticker": "ADI",
-      "market_cap": 176606479823.02527
+      "market_cap": 172631631902.3104
     },
     {
       "ticker": "SAN",
-      "market_cap": 167684537785.50903
-    },
-    {
-      "ticker": "COP",
-      "market_cap": 162582887193.30957
+      "market_cap": 165091473603.001
     },
     {
       "ticker": "PFE",
-      "market_cap": 161419855979.1027
+      "market_cap": 163956289150.83038
     },
     {
       "ticker": "DHR",
-      "market_cap": 160672370964.90906
+      "market_cap": 162839247163.31244
+    },
+    {
+      "ticker": "COP",
+      "market_cap": 162606538945.9299
     },
     {
       "ticker": "SCHW",
-      "market_cap": 156255475426.707
-    },
-    {
-      "ticker": "BUD",
-      "market_cap": 154497855378.8286
+      "market_cap": 155590958773.13174
     },
     {
       "ticker": "T",
-      "market_cap": 154197872769.75293
+      "market_cap": 154837845969.12207
+    },
+    {
+      "ticker": "BUD",
+      "market_cap": 153651129330.68814
     },
     {
       "ticker": "SONY",
-      "market_cap": 153982467742.90048
+      "market_cap": 152791466432.8945
     },
     {
-      "ticker": "CRM",
-      "market_cap": 150510244018.5547
+      "ticker": "ACN",
+      "market_cap": 152185785425.03967
     }
   ]
 }
