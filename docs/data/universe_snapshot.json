@@ -1,9 +1,9 @@
 {
   "source": "nasdaq_screener",
-  "updated": "2026-12-08T00:31:51.403812+00:00",
+  "updated": "2026-12-08T08:11:52.484299+00:00",
   "static_count": 139,
   "dynamic_count": 240,
-  "candidate_count": 260,
+  "candidate_count": 261,
   "new_dynamic_tickers": [
     "ABNB",
     "ABT",
@@ -16,9 +16,9 @@
     "ANT",
     "APH",
     "APP",
+    "ARGX",
     "ARM",
     "ASML",
-    "ASX",
     "AZN",
     "BABA",
     "BAM",
@@ -50,11 +50,11 @@
     "EOG",
     "EPD",
     "EQNR",
-    "FDX",
     "GD",
     "GEV",
     "GLW",
-    "GOOG"
+    "GOOG",
+    "GOOGM"
   ],
   "error": "",
   "selected_count": 100,
@@ -66,10 +66,6 @@
     {
       "ticker": "GOOGL",
       "market_cap": 3537598500000.0
-    },
-    {
-      "ticker": "GOOG",
-      "market_cap": 3491250255065.918
     },
     {
       "ticker": "MSFT",
@@ -458,6 +454,10 @@
     {
       "ticker": "TJX",
       "market_cap": 150193033639.75385
+    },
+    {
+      "ticker": "HDB",
+      "market_cap": 146580101900.28055
     }
   ]
 }

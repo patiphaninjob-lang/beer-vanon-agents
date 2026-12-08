@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-08T08:30:19.560766",
+  "updated": "2026-12-08T16:10:20.972651",
   "latest": {
     "date": "2026-12-08",
-    "archive_key": "2026-12-08-premarket",
-    "run_phase": "premarket",
-    "generated": "2026-12-08T08:30:19.551902",
-    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-08&phase=premarket",
+    "archive_key": "2026-12-08-postmarket",
+    "run_phase": "postmarket",
+    "generated": "2026-12-08T16:10:20.961600",
+    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-08&phase=postmarket",
     "health": {
       "status": "warning",
       "issues": [
@@ -27,7 +27,6 @@
         "fallback_analysis": [
           "AAPL",
           "GOOGL",
-          "GOOG",
           "MSFT",
           "NVDA",
           "AMZN",
@@ -44,7 +43,8 @@
           "SKHY",
           "JPM",
           "V",
-          "MU"
+          "MU",
+          "AMD"
         ]
       }
     }
@@ -77,11 +77,11 @@
       }
     },
     "postmarket": {
-      "date": "2026-12-04",
-      "archive_key": "2026-12-04-postmarket",
+      "date": "2026-12-08",
+      "archive_key": "2026-12-08-postmarket",
       "run_phase": "postmarket",
-      "generated": "2026-12-04T06:04:59.643749",
-      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-04&phase=postmarket",
+      "generated": "2026-12-08T16:10:20.961600",
+      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-08&phase=postmarket",
       "health": {
         "status": "warning",
         "issues": [
@@ -102,24 +102,24 @@
           "market_cap": [],
           "fallback_analysis": [
             "AAPL",
-            "NVDA",
             "GOOGL",
-            "GOOG",
             "MSFT",
+            "NVDA",
             "AMZN",
             "TSM",
             "SPCX",
-            "TSLA",
-            "AVGO",
-            "ANT",
             "META",
+            "ANT",
+            "AVGO",
+            "TSLA",
             "LLY",
             "BRK-A",
             "BRK-B",
             "WMT",
             "SKHY",
-            "MU",
             "JPM",
+            "V",
+            "MU",
             "AMD"
           ]
         }

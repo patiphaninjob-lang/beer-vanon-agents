@@ -5061,5 +5061,13 @@
     "exchange": "NMS",
     "homework_34": null,
     "homework_updated": null
+  },
+  "HDB": {
+    "name": "HDFC Bank Limited",
+    "sector": "Financial Services",
+    "pe_ratio": 18.380646,
+    "exchange": "NYQ",
+    "homework_34": null,
+    "homework_updated": null
   }
 }
