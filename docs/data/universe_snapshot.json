@@ -1,6 +1,6 @@
 {
   "source": "nasdaq_screener",
-  "updated": "2026-12-08T08:11:52.484299+00:00",
+  "updated": "2026-12-08T12:24:51.230853+00:00",
   "static_count": 139,
   "dynamic_count": 240,
   "candidate_count": 261,
@@ -66,6 +66,10 @@
     {
       "ticker": "GOOGL",
       "market_cap": 3537598500000.0
+    },
+    {
+      "ticker": "GOOG",
+      "market_cap": 3491250255065.918
     },
     {
       "ticker": "MSFT",
@@ -233,7 +237,7 @@
     },
     {
       "ticker": "SHEL",
-      "market_cap": 278215206452.0151
+      "market_cap": 278174291440.3936
     },
     {
       "ticker": "RTX",
@@ -344,12 +348,12 @@
       "market_cap": 193590095090.4303
     },
     {
-      "ticker": "TTE",
-      "market_cap": 193252649357.20605
-    },
-    {
       "ticker": "BHP",
       "market_cap": 193126824277.8096
+    },
+    {
+      "ticker": "TTE",
+      "market_cap": 193041491693.93567
     },
     {
       "ticker": "C",
@@ -389,7 +393,7 @@
     },
     {
       "ticker": "NVO",
-      "market_cap": 180214557738.61792
+      "market_cap": 180169352188.78653
     },
     {
       "ticker": "TMUS",
@@ -454,10 +458,6 @@
     {
       "ticker": "TJX",
       "market_cap": 150193033639.75385
-    },
-    {
-      "ticker": "HDB",
-      "market_cap": 146580101900.28055
     }
   ]
 }
