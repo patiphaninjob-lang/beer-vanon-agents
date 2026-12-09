@@ -1,9 +1,9 @@
 {
   "source": "nasdaq_screener",
-  "updated": "2026-12-08T22:24:58.660672+00:00",
+  "updated": "2026-12-09T07:40:45.810834+00:00",
   "static_count": 139,
   "dynamic_count": 240,
-  "candidate_count": 261,
+  "candidate_count": 260,
   "new_dynamic_tickers": [
     "ABNB",
     "ABT",
@@ -85,7 +85,7 @@
     },
     {
       "ticker": "SPCX",
-      "market_cap": 1835141233678.625
+      "market_cap": 1835209205310.9575
     },
     {
       "ticker": "TSM",
@@ -305,7 +305,7 @@
     },
     {
       "ticker": "LRCX",
-      "market_cap": 236049593440.39917
+      "market_cap": 236055845394.86694
     },
     {
       "ticker": "GS",
