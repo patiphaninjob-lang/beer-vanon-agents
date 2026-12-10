@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-09T15:39:17.470924",
+  "updated": "2026-12-10T09:29:18.786430",
   "latest": {
-    "date": "2026-12-09",
-    "archive_key": "2026-12-09-postmarket",
-    "run_phase": "postmarket",
-    "generated": "2026-12-09T15:39:17.456567",
-    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-09&phase=postmarket",
+    "date": "2026-12-10",
+    "archive_key": "2026-12-10-premarket",
+    "run_phase": "premarket",
+    "generated": "2026-12-10T09:29:18.775868",
+    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-10&phase=premarket",
     "health": {
       "status": "warning",
       "issues": [
@@ -26,9 +26,9 @@
         "market_cap": [],
         "fallback_analysis": [
           "AAPL",
-          "MSFT",
           "GOOGL",
           "GOOG",
+          "MSFT",
           "NVDA",
           "AMZN",
           "SPCX",
@@ -42,9 +42,9 @@
           "BRK-B",
           "WMT",
           "SKHY",
+          "MU",
           "JPM",
-          "V",
-          "MU"
+          "V"
         ]
       }
     }
@@ -126,11 +126,11 @@
       }
     },
     "premarket": {
-      "date": "2026-12-09",
-      "archive_key": "2026-12-09-premarket",
+      "date": "2026-12-10",
+      "archive_key": "2026-12-10-premarket",
       "run_phase": "premarket",
-      "generated": "2026-12-09T06:23:27.033113",
-      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-09&phase=premarket",
+      "generated": "2026-12-10T09:29:18.775868",
+      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-10&phase=premarket",
       "health": {
         "status": "warning",
         "issues": [
@@ -151,9 +151,9 @@
           "market_cap": [],
           "fallback_analysis": [
             "AAPL",
-            "MSFT",
             "GOOGL",
             "GOOG",
+            "MSFT",
             "NVDA",
             "AMZN",
             "SPCX",
@@ -167,9 +167,9 @@
             "BRK-B",
             "WMT",
             "SKHY",
+            "MU",
             "JPM",
-            "V",
-            "MU"
+            "V"
           ]
         }
       }
