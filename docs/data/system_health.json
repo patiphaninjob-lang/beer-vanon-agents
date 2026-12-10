@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T06:53:47.912807+00:00",
+  "updated": "2026-12-10T01:03:15.608559+00:00",
   "status": "ok",
   "checks": [
     {
@@ -18,24 +18,24 @@
       "name": "gmail",
       "status": "ok",
       "message": "smtp login ok",
-      "elapsed_ms": 282
+      "elapsed_ms": 442
     },
     {
       "name": "universe",
       "status": "ok",
       "message": "nasdaq_screener candidates 260, dynamic 240",
-      "elapsed_ms": 2247
+      "elapsed_ms": 3439
     },
     {
       "name": "yfinance",
       "status": "ok",
       "message": "SPY and SPCX history ok",
-      "elapsed_ms": 827
+      "elapsed_ms": 1206
     },
     {
       "name": "archive_freshness",
       "status": "ok",
-      "message": "latest archive age 0.5h",
+      "message": "latest archive age 9.4h",
       "elapsed_ms": 0
     }
   ]
