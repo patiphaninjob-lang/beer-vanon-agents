@@ -1,6 +1,6 @@
 {
   "source": "nasdaq_screener",
-  "updated": "2026-12-11T04:24:48.602900+00:00",
+  "updated": "2026-12-11T12:01:32.718143+00:00",
   "static_count": 139,
   "dynamic_count": 240,
   "candidate_count": 259,
@@ -77,7 +77,7 @@
     },
     {
       "ticker": "NVDA",
-      "market_cap": 3032138782630.9204
+      "market_cap": 3013679992675.7812
     },
     {
       "ticker": "AMZN",
@@ -165,7 +165,7 @@
     },
     {
       "ticker": "COST",
-      "market_cap": 472517663624.78723
+      "market_cap": 473245593334.04114
     },
     {
       "ticker": "CSCO",
@@ -237,7 +237,7 @@
     },
     {
       "ticker": "SHEL",
-      "market_cap": 274893283635.19794
+      "market_cap": 274784533424.246
     },
     {
       "ticker": "HSBC",
@@ -284,10 +284,6 @@
       "market_cap": 241747033479.28436
     },
     {
-      "ticker": "DELL",
-      "market_cap": 240057370729.37402
-    },
-    {
       "ticker": "ANET",
       "market_cap": 237608086396.88507
     },
@@ -330,6 +326,10 @@
     {
       "ticker": "GILD",
       "market_cap": 210100957068.4174
+    },
+    {
+      "ticker": "DELL",
+      "market_cap": 205759368749.29883
     },
     {
       "ticker": "AXP",
