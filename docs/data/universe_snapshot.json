@@ -1,6 +1,6 @@
 {
   "source": "nasdaq_screener",
-  "updated": "2026-12-12T04:11:48.607282+00:00",
+  "updated": "2026-12-12T12:19:52.331129+00:00",
   "static_count": 139,
   "dynamic_count": 240,
   "candidate_count": 259,
@@ -165,7 +165,7 @@
     },
     {
       "ticker": "COST",
-      "market_cap": 465505537971.4508
+      "market_cap": 465493995046.9971
     },
     {
       "ticker": "CSCO",
@@ -237,7 +237,7 @@
     },
     {
       "ticker": "HSBC",
-      "market_cap": 267884325551.169
+      "market_cap": 267868635551.77936
     },
     {
       "ticker": "IBM",
@@ -245,7 +245,7 @@
     },
     {
       "ticker": "SHEL",
-      "market_cap": 259847846053.91223
+      "market_cap": 259755291423.3603
     },
     {
       "ticker": "AMGN",
@@ -277,7 +277,7 @@
     },
     {
       "ticker": "TM",
-      "market_cap": 245799799926.52618
+      "market_cap": 245733797632.4768
     },
     {
       "ticker": "CAT",
@@ -321,7 +321,7 @@
     },
     {
       "ticker": "MUFG",
-      "market_cap": 213830422543.18158
+      "market_cap": 213830353234.2999
     },
     {
       "ticker": "SHOP",
