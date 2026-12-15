@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T00:44:34.738203",
+  "updated": "2026-12-16T04:54:38.599033",
   "latest": {
-    "date": "2026-12-15",
-    "archive_key": "2026-12-15-postmarket",
+    "date": "2026-12-14",
+    "archive_key": "2026-12-14-postmarket",
     "run_phase": "postmarket",
-    "generated": "2026-12-16T00:44:34.725844",
-    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-15&phase=postmarket",
+    "generated": "2026-12-16T04:54:38.583762",
+    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-14&phase=postmarket",
     "health": {
       "status": "warning",
       "issues": [
@@ -77,11 +77,11 @@
       }
     },
     "postmarket": {
-      "date": "2026-12-15",
-      "archive_key": "2026-12-15-postmarket",
+      "date": "2026-12-14",
+      "archive_key": "2026-12-14-postmarket",
       "run_phase": "postmarket",
-      "generated": "2026-12-16T00:44:34.725844",
-      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-15&phase=postmarket",
+      "generated": "2026-12-16T04:54:38.583762",
+      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-14&phase=postmarket",
       "health": {
         "status": "warning",
         "issues": [
