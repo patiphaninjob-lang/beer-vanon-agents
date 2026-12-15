@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-12T20:18:20.251307",
+  "updated": "2026-12-15T16:39:09.320064",
   "latest": {
-    "date": "2026-12-12",
-    "archive_key": "2026-12-12-postmarket",
-    "run_phase": "postmarket",
-    "generated": "2026-12-12T20:18:20.240171",
-    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-12&phase=postmarket",
+    "date": "2026-12-15",
+    "archive_key": "2026-12-15-premarket",
+    "run_phase": "premarket",
+    "generated": "2026-12-15T16:39:09.304783",
+    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-15&phase=premarket",
     "health": {
       "status": "warning",
       "issues": [
@@ -27,8 +27,8 @@
         "fallback_analysis": [
           "AAPL",
           "GOOGL",
-          "MSFT",
           "GOOG",
+          "MSFT",
           "NVDA",
           "AMZN",
           "SPCX",
@@ -43,8 +43,8 @@
           "WMT",
           "SKHY",
           "MU",
-          "JPM",
-          "V"
+          "V",
+          "JPM"
         ]
       }
     }
@@ -126,11 +126,11 @@
       }
     },
     "premarket": {
-      "date": "2026-12-12",
-      "archive_key": "2026-12-12-premarket",
+      "date": "2026-12-15",
+      "archive_key": "2026-12-15-premarket",
       "run_phase": "premarket",
-      "generated": "2026-12-12T12:10:21.797296",
-      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-12&phase=premarket",
+      "generated": "2026-12-15T16:39:09.304783",
+      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-15&phase=premarket",
       "health": {
         "status": "warning",
         "issues": [
@@ -152,8 +152,8 @@
           "fallback_analysis": [
             "AAPL",
             "GOOGL",
-            "MSFT",
             "GOOG",
+            "MSFT",
             "NVDA",
             "AMZN",
             "SPCX",
@@ -168,8 +168,8 @@
             "WMT",
             "SKHY",
             "MU",
-            "JPM",
-            "V"
+            "V",
+            "JPM"
           ]
         }
       }
