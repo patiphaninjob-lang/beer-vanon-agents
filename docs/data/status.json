@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-15T16:39:09.320064",
+  "updated": "2026-12-16T00:44:34.738203",
   "latest": {
     "date": "2026-12-15",
-    "archive_key": "2026-12-15-premarket",
-    "run_phase": "premarket",
-    "generated": "2026-12-15T16:39:09.304783",
-    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-15&phase=premarket",
+    "archive_key": "2026-12-15-postmarket",
+    "run_phase": "postmarket",
+    "generated": "2026-12-16T00:44:34.725844",
+    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-15&phase=postmarket",
     "health": {
       "status": "warning",
       "issues": [
@@ -32,17 +32,17 @@
           "NVDA",
           "AMZN",
           "SPCX",
-          "META",
-          "TSM",
-          "AVGO",
           "ANT",
+          "META",
+          "AVGO",
+          "TSM",
           "TSLA",
           "LLY",
           "BRK-A",
           "BRK-B",
           "WMT",
-          "SKHY",
           "MU",
+          "SKHY",
           "V",
           "JPM"
         ]
@@ -77,11 +77,11 @@
       }
     },
     "postmarket": {
-      "date": "2026-12-12",
-      "archive_key": "2026-12-12-postmarket",
+      "date": "2026-12-15",
+      "archive_key": "2026-12-15-postmarket",
       "run_phase": "postmarket",
-      "generated": "2026-12-12T20:18:20.240171",
-      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-12&phase=postmarket",
+      "generated": "2026-12-16T00:44:34.725844",
+      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-15&phase=postmarket",
       "health": {
         "status": "warning",
         "issues": [
@@ -103,24 +103,24 @@
           "fallback_analysis": [
             "AAPL",
             "GOOGL",
-            "MSFT",
             "GOOG",
+            "MSFT",
             "NVDA",
             "AMZN",
             "SPCX",
-            "META",
-            "TSM",
-            "AVGO",
             "ANT",
+            "META",
+            "AVGO",
+            "TSM",
             "TSLA",
             "LLY",
             "BRK-A",
             "BRK-B",
             "WMT",
-            "SKHY",
             "MU",
-            "JPM",
-            "V"
+            "SKHY",
+            "V",
+            "JPM"
           ]
         }
       }
