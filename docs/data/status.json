@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T13:01:09.796653",
+  "updated": "2026-12-16T18:10:48.498131",
   "latest": {
     "date": "2026-12-16",
-    "archive_key": "2026-12-16-premarket",
-    "run_phase": "premarket",
-    "generated": "2026-12-16T13:01:09.785833",
-    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-16&phase=premarket",
+    "archive_key": "2026-12-16-postmarket",
+    "run_phase": "postmarket",
+    "generated": "2026-12-16T18:10:48.487748",
+    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-16&phase=postmarket",
     "health": {
       "status": "warning",
       "issues": [
@@ -77,11 +77,11 @@
       }
     },
     "postmarket": {
-      "date": "2026-12-14",
-      "archive_key": "2026-12-14-postmarket",
+      "date": "2026-12-16",
+      "archive_key": "2026-12-16-postmarket",
       "run_phase": "postmarket",
-      "generated": "2026-12-16T04:54:38.583762",
-      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-14&phase=postmarket",
+      "generated": "2026-12-16T18:10:48.487748",
+      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-16&phase=postmarket",
       "health": {
         "status": "warning",
         "issues": [
@@ -114,8 +114,8 @@
             "TSM",
             "TSLA",
             "LLY",
-            "BRK-A",
             "BRK-B",
+            "BRK-A",
             "WMT",
             "MU",
             "SKHY",

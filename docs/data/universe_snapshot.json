@@ -1,6 +1,6 @@
 {
   "source": "nasdaq_screener",
-  "updated": "2026-12-16T05:02:39.305866+00:00",
+  "updated": "2026-12-16T10:12:19.800425+00:00",
   "static_count": 139,
   "dynamic_count": 240,
   "candidate_count": 260,
@@ -241,7 +241,7 @@
     },
     {
       "ticker": "SHEL",
-      "market_cap": 252156435712.44
+      "market_cap": 252156428006.9623
     },
     {
       "ticker": "IBM",
