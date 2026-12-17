@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17T04:16:52.575572",
+  "updated": "2026-12-18T01:13:14.980033",
   "latest": {
-    "date": "2026-12-17",
-    "archive_key": "2026-12-17-premarket",
+    "date": "2026-12-18",
+    "archive_key": "2026-12-18-premarket",
     "run_phase": "premarket",
-    "generated": "2026-12-17T04:16:52.564078",
-    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-17&phase=premarket",
+    "generated": "2026-12-18T01:13:14.966768",
+    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-18&phase=premarket",
     "health": {
       "status": "warning",
       "issues": [
@@ -25,26 +25,26 @@
         "market_indices": [],
         "market_cap": [],
         "fallback_analysis": [
+          "AAPL",
           "GOOGL",
-          "GOOG",
           "MSFT",
           "NVDA",
           "AMZN",
           "SPCX",
-          "ANT",
           "AVGO",
-          "TSM",
           "META",
           "TSLA",
-          "LLY",
           "BRK-B",
-          "BRK-A",
-          "WMT",
+          "LLY",
           "MU",
-          "SKHY",
-          "V",
+          "WMT",
+          "AMD",
           "JPM",
-          "AMD"
+          "V",
+          "XOM",
+          "JNJ",
+          "MA",
+          "ABBV"
         ]
       }
     }
@@ -126,11 +126,11 @@
       }
     },
     "premarket": {
-      "date": "2026-12-17",
-      "archive_key": "2026-12-17-premarket",
+      "date": "2026-12-18",
+      "archive_key": "2026-12-18-premarket",
       "run_phase": "premarket",
-      "generated": "2026-12-17T04:16:52.564078",
-      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-17&phase=premarket",
+      "generated": "2026-12-18T01:13:14.966768",
+      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-18&phase=premarket",
       "health": {
         "status": "warning",
         "issues": [
@@ -150,26 +150,26 @@
           "market_indices": [],
           "market_cap": [],
           "fallback_analysis": [
+            "AAPL",
             "GOOGL",
-            "GOOG",
             "MSFT",
             "NVDA",
             "AMZN",
             "SPCX",
-            "ANT",
             "AVGO",
-            "TSM",
             "META",
             "TSLA",
-            "LLY",
             "BRK-B",
-            "BRK-A",
-            "WMT",
+            "LLY",
             "MU",
-            "SKHY",
-            "V",
+            "WMT",
+            "AMD",
             "JPM",
-            "AMD"
+            "V",
+            "XOM",
+            "JNJ",
+            "MA",
+            "ABBV"
           ]
         }
       }
