@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:36:34.038809+00:00",
+  "updated": "2026-12-18T16:28:06.429371+00:00",
   "status": "warning",
   "checks": [
     {
@@ -12,30 +12,30 @@
       "name": "groq",
       "status": "ok",
       "message": "models reachable (11)",
-      "elapsed_ms": 472
+      "elapsed_ms": 360
     },
     {
       "name": "gmail",
       "status": "ok",
       "message": "smtp login ok",
-      "elapsed_ms": 457
+      "elapsed_ms": 511
     },
     {
       "name": "universe",
       "status": "warning",
       "message": "static fallback (TimeoutError: The read operation timed out)",
-      "elapsed_ms": 20073
+      "elapsed_ms": 20189
     },
     {
       "name": "yfinance",
       "status": "ok",
       "message": "SPY and SPCX history ok",
-      "elapsed_ms": 1041
+      "elapsed_ms": 1359
     },
     {
       "name": "archive_freshness",
       "status": "ok",
-      "message": "latest archive age 0.4h",
+      "message": "latest archive age 6.2h",
       "elapsed_ms": 0
     }
   ]
