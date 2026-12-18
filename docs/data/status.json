@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18T01:13:14.980033",
+  "updated": "2026-12-18T10:16:34.602364",
   "latest": {
-    "date": "2026-12-18",
-    "archive_key": "2026-12-18-premarket",
-    "run_phase": "premarket",
-    "generated": "2026-12-18T01:13:14.966768",
-    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-18&phase=premarket",
+    "date": "2026-12-17",
+    "archive_key": "2026-12-17-postmarket",
+    "run_phase": "postmarket",
+    "generated": "2026-12-18T10:16:34.591875",
+    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-17&phase=postmarket",
     "health": {
       "status": "warning",
       "issues": [
@@ -27,8 +27,8 @@
         "fallback_analysis": [
           "AAPL",
           "GOOGL",
-          "MSFT",
           "NVDA",
+          "MSFT",
           "AMZN",
           "SPCX",
           "AVGO",
@@ -77,11 +77,11 @@
       }
     },
     "postmarket": {
-      "date": "2026-12-16",
-      "archive_key": "2026-12-16-postmarket",
+      "date": "2026-12-17",
+      "archive_key": "2026-12-17-postmarket",
       "run_phase": "postmarket",
-      "generated": "2026-12-16T18:10:48.487748",
-      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-16&phase=postmarket",
+      "generated": "2026-12-18T10:16:34.591875",
+      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-17&phase=postmarket",
       "health": {
         "status": "warning",
         "issues": [
@@ -103,24 +103,24 @@
           "fallback_analysis": [
             "AAPL",
             "GOOGL",
-            "GOOG",
-            "MSFT",
             "NVDA",
+            "MSFT",
             "AMZN",
             "SPCX",
-            "ANT",
-            "META",
             "AVGO",
-            "TSM",
+            "META",
             "TSLA",
-            "LLY",
             "BRK-B",
-            "BRK-A",
-            "WMT",
+            "LLY",
             "MU",
-            "SKHY",
+            "WMT",
+            "AMD",
+            "JPM",
             "V",
-            "JPM"
+            "XOM",
+            "JNJ",
+            "MA",
+            "ABBV"
           ]
         }
       }
