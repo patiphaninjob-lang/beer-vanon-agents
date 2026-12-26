@@ -1,6 +1,6 @@
 {
   "source": "static_fallback",
-  "updated": "2026-12-25T17:46:27.448552+00:00",
+  "updated": "2026-12-26T02:59:00.560781+00:00",
   "static_count": 139,
   "dynamic_count": 0,
   "candidate_count": 139,
@@ -8,10 +8,6 @@
   "error": "TimeoutError: The read operation timed out",
   "selected_count": 100,
   "selected": [
-    {
-      "ticker": "AAPL",
-      "market_cap": 5023339547074.279
-    },
     {
       "ticker": "GOOGL",
       "market_cap": 3601035585021.9727
@@ -407,6 +403,10 @@
     {
       "ticker": "EMR",
       "market_cap": 90256184861.73444
+    },
+    {
+      "ticker": "ECL",
+      "market_cap": 86053127847.90741
     }
   ]
 }

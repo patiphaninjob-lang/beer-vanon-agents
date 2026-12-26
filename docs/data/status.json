@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-26T01:44:55.764914",
+  "updated": "2026-12-26T10:57:31.489683",
   "latest": {
-    "date": "2026-12-26",
-    "archive_key": "2026-12-26-premarket",
-    "run_phase": "premarket",
-    "generated": "2026-12-26T01:44:55.756781",
-    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-26&phase=premarket",
+    "date": "2026-12-25",
+    "archive_key": "2026-12-25-postmarket",
+    "run_phase": "postmarket",
+    "generated": "2026-12-26T10:57:31.473044",
+    "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-25&phase=postmarket",
     "health": {
       "status": "warning",
       "issues": [
@@ -25,7 +25,6 @@
         "market_indices": [],
         "market_cap": [],
         "fallback_analysis": [
-          "AAPL",
           "GOOGL",
           "MSFT",
           "NVDA",
@@ -44,7 +43,8 @@
           "XOM",
           "JNJ",
           "MA",
-          "ABBV"
+          "ABBV",
+          "COST"
         ]
       }
     }
@@ -77,11 +77,11 @@
       }
     },
     "postmarket": {
-      "date": "2026-12-24",
-      "archive_key": "2026-12-24-postmarket",
+      "date": "2026-12-25",
+      "archive_key": "2026-12-25-postmarket",
       "run_phase": "postmarket",
-      "generated": "2026-12-25T11:03:05.418453",
-      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-24&phase=postmarket",
+      "generated": "2026-12-26T10:57:31.473044",
+      "url": "https://patiphaninjob-lang.github.io/beer-vanon-agents/?date=2026-12-25&phase=postmarket",
       "health": {
         "status": "warning",
         "issues": [
@@ -101,7 +101,6 @@
           "market_indices": [],
           "market_cap": [],
           "fallback_analysis": [
-            "AAPL",
             "GOOGL",
             "MSFT",
             "NVDA",
@@ -120,7 +119,8 @@
             "XOM",
             "JNJ",
             "MA",
-            "ABBV"
+            "ABBV",
+            "COST"
           ]
         }
       }
